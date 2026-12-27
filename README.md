@@ -2,7 +2,7 @@
 
 My portfolio, set up as an exam room. **[Take a seat](https://shreeyasharma.ca)**
 
-[![The home page: a yellow exam room with a chair, an eye chart and a shelf of glasses](home.jpg)](https://shreeyasharma.ca)
+[![The home page: a light, neutral exam room with a chair, an eye chart and a shelf of glasses](home.jpg)](https://shreeyasharma.ca)
 
 ## Why an eye exam?
 
