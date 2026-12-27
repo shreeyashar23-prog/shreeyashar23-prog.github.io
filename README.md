@@ -10,7 +10,6 @@ I co-founded ReAlign, an app that screens kids for lazy eye. It taught me that t
 
 ## Things to try
 
-- **Find the $32.** It's hidden around the site, $8 at a time. Find it all and you get a refund receipt.
 - **Put your name on the eye chart.**
 - **Try on the glasses** in Experience. Each pair is a different job.
 - **Flip the lenses** in Projects. Lens one is the claim, and lens two is the fine print. Every project has a small demo.
