@@ -2,7 +2,7 @@
 
 My portfolio, set up as an exam room. **[Take a seat](https://shreeyasharma.ca)**
 
-[![The home page: a warm cream and blue exam room with a chair, an eye chart and a shelf of glasses](home.jpg)](https://shreeyasharma.ca)
+[![The home page: a watercolour exam room with a blue chair, an eye chart of currency signs and a piggy bank](home.jpg)](https://shreeyasharma.ca)
 
 ## Why an eye exam?
 
@@ -10,16 +10,16 @@ I co-founded ReAlign, an app that screens kids for lazy eye. It taught me that t
 
 ## Things to try
 
-- **Put your name on the eye chart.**
-- **Try on the glasses** in Experience. Each pair is a different job.
-- **Flip the lenses** in Projects. Lens one is the claim, and lens two is the fine print. Every project has a small demo.
+- **Move the magnifying glass** over the eye chart to read the fine print.
+- **Repaint the room**, or put your own name on the chart.
+- **Watch each project run** in Projects. Most have a small demo to try.
 - **Slide the math and business lenses together** in Story.
 
 In a hurry? There's a [quick version](https://shreeyasharma.ca/#quick) with everything on one page.
 
 ## How it's built
 
-HTML, CSS and JavaScript, with no framework. The page is in `index.html` and the pictures are in `photos`. The room is drawn with SVG, and the site runs on GitHub Pages.
+HTML, CSS and JavaScript, with no framework. The page is in `index.html`, the paintings are in `art` and the photos are in `photos`. The site runs on GitHub Pages.
 
 If your device is set to reduce motion, the animations calm down.
 
