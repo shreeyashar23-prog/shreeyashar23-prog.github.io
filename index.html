@@ -4,19 +4,18 @@
 <meta name="description" content="Shreeya Sharma: math and business student building fintech tools that read the fine print.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;600;700&family=Roboto+Slab:wght@600;800&display=swap" rel="stylesheet">
-<link rel="canonical" href="https://shreeyasharma.ca/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f1eadd'/%3E%3Cg fill='none' stroke='%231c2a66' stroke-width='3'%3E%3Ccircle cx='9.5' cy='17' r='5'/%3E%3Ccircle cx='22.5' cy='17' r='5'/%3E%3Cpath d='M14.500 16q1.500-1.500 3 0'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="canonical" href="https://shreeyasharma.ca/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff2a8'/%3E%3Cg fill='none' stroke='%231c2a66' stroke-width='3'%3E%3Ccircle cx='9.5' cy='17' r='5'/%3E%3Ccircle cx='22.5' cy='17' r='5'/%3E%3Cpath d='M14.500 16q1.500-1.500 3 0'/%3E%3C/g%3E%3C/svg%3E">
 <meta property="og:type" content="website"><meta property="og:url" content="https://shreeyasharma.ca/"><meta property="og:title" content="Shreeya Sharma"><meta property="og:description" content="Shreeya Sharma: math and business student building fintech tools that read the fine print."><meta property="og:image" content="https://shreeyasharma.ca/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A cartoon eye exam room with an eye chart that spells Shreeya Sharma"><meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:light dark;
-/* paint: oat */
---w:#f1eadd;--w2:#e6dcc9;--ac:#ffd66b;--deep:#1c2a66;--k:#151f4d;--pop:#e4472b;--chair:#2f55d4;--chair2:#2140a6;--two:#2f55d4;--soft:#f8f4eb;
+/* paint: light yellow */
+--w:#fff2a8;--w2:#fde88c;--ac:#ffd66b;--deep:#1c2a66;--k:#151f4d;--pop:#e4472b;--chair:#2f55d4;--chair2:#2140a6;--two:#2f55d4;--soft:#fffbe2;
 --wall:light-dark(var(--w),color-mix(in srgb,var(--deep) 88%,#fff));--wall2:light-dark(var(--w2),var(--deep));--ink:light-dark(var(--k),#f6f3ff);
 --floor:light-dark(#fffaf0,color-mix(in srgb,var(--deep) 70%,#fff));--floor2:light-dark(var(--deep),color-mix(in srgb,var(--deep) 62%,#000));
 --paper:light-dark(#fffdf8,color-mix(in srgb,var(--deep) 82%,#000));--red:light-dark(var(--pop),color-mix(in srgb,var(--pop) 70%,#fff));--vinyl:light-dark(var(--chair),color-mix(in srgb,var(--chair) 80%,#000));--vinyl2:light-dark(var(--chair2),color-mix(in srgb,var(--chair2) 75%,#000));
 --tint:light-dark(var(--soft),color-mix(in srgb,var(--deep) 94%,#fff));
 --wood:light-dark(#d79a5b,#7a5433);--wood2:light-dark(#b17641,#57391f);--chrome:light-dark(#edf0f5,#98a0b8);--chrome2:light-dark(#a5adc2,#5d6684);
 --glow:light-dark(#ffffff00,#fff6d055)}
-:root[data-paint=butter]{--w:#fff2a8;--w2:#fde88c;--soft:#fffbe2}
 :root[data-paint=lilac]{--ac:#cbc4f6;--w:#cbc4f6;--w2:#b3a9ee;--deep:#33205f;--k:#251546;--pop:#d9441f;--chair:#ec6040;--chair2:#c0432a;--two:#5a3dc6;--soft:#efecff}
 :root[data-paint=blush]{--ac:#f8c6cd;--w:#f8c6cd;--w2:#f0aab6;--deep:#4e1231;--k:#3b0c24;--pop:#c41c49;--chair:#96204b;--chair2:#701436;--two:#1c6d69;--soft:#ffeef0}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -266,7 +265,7 @@ ul.feat{list-style:none;margin:0!important;padding:0!important;display:flex;flex
 <div class="view on" data-view="home">
 <header id="room"><div class="in"><div class="hi"><h1 tabindex="-1">Hi, I'm Shreeya.</h1>
 <p class="lead">I study math at Waterloo and business at Laurier, with distinction in both so far. I like finding the number nobody mentioned, so I built you an eye exam for money.</p>
-<div class="acts"><a class="btn" href="#projects">Test your eyes</a><button class="btn b2" id="whyb" aria-expanded="false" aria-controls="why">Why an eye exam?</button><p class="why" id="why" hidden>I co-founded <a id="whyr" href="#experience">ReAlign</a>, an app that screens kids for lazy eye. It taught me that the things worth catching are easy to miss. Money works the same way.</p></div><div class="kit"><form id="namef"><label for="who">Or put your own name on the chart</label><span><input id="who" maxlength="14" autocomplete="off" placeholder="Your first name"><button>Show me</button></span></form><div class="paint" id="paint" role="group" aria-label="Wall colour"><span>Repaint the room</span><button data-p="" style="--c:#f1eadd" aria-label="Oat" title="Oat"></button><button data-p="butter" style="--c:#fff2a8" aria-label="Light yellow" title="Light yellow"></button><button data-p="lilac" style="--c:#cbc4f6" aria-label="Lilac"></button><button data-p="blush" style="--c:#f8c6cd" aria-label="Blush"></button></div></div></div>
+<div class="acts"><a class="btn" href="#projects">Test your eyes</a><button class="btn b2" id="whyb" aria-expanded="false" aria-controls="why">Why an eye exam?</button><p class="why" id="why" hidden>I co-founded <a id="whyr" href="#experience">ReAlign</a>, an app that screens kids for lazy eye. It taught me that the things worth catching are easy to miss. Money works the same way.</p></div><div class="kit"><form id="namef"><label for="who">Or put your own name on the chart</label><span><input id="who" maxlength="14" autocomplete="off" placeholder="Your first name"><button>Show me</button></span></form><div class="paint" id="paint" role="group" aria-label="Wall colour"><span>Repaint the room</span><button data-p="" style="--c:#fff2a8" aria-label="Light yellow" title="Light yellow"></button><button data-p="lilac" style="--c:#cbc4f6" aria-label="Lilac"></button><button data-p="blush" style="--c:#f8c6cd" aria-label="Blush"></button></div></div></div>
 <svg id="scene" viewBox="0 0 900 720" role="group" aria-label="An optometry room: eye chart, red exam chair, phoropter, glasses cabinet and prescription pad">
 <defs>
 <clipPath id="lc"><circle id="lcc" r="66"/></clipPath>
